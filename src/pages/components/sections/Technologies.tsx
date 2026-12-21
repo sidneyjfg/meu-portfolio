@@ -4,7 +4,7 @@ import { TECHNOLOGIES } from "@/data";
 const education = [
   {
     title: "Análise e Desenvolvimento de Sistemas",
-    text: "Universidade Positivo - graduação em andamento, com previsão de conclusão em dezembro de 2026.",
+    text: "Universidade Positivo - graduação com conclusão prevista para dezembro de 2026.",
   },
   {
     title: "Técnico em Tecnologia da Informação",

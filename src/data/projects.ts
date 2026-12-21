@@ -1,4 +1,4 @@
-export type ProjectStatus = "Produto real" | "Módulo real" | "Projeto mobile" | "MVP em pausa" | "Case técnico";
+export type ProjectStatus = "Produto no ar" | "Uso próprio" | "Produto próprio" | "Ferramenta no ar" | "Case técnico" | "Open source";
 
 export type Project = {
   title: string;
@@ -6,62 +6,117 @@ export type Project = {
   summary: string;
   technicalFocus: string[];
   stack: string[];
-  github?: string | null;
-  demo?: string | null;
+  github?: string;
+  demo?: string;
+  docs?: string;
 };
 
 export const PROJECTS: Project[] = [
   {
-    title: "Hubly",
-    status: "Produto real",
+    title: "Rumo",
+    status: "Produto no ar",
     summary:
-      "SaaS próprio de agendamento, gestão e presença digital para clínicas, barbearias e salões, com foco em agenda, clientes, profissionais, planos e operação diária.",
+      "SaaS de monitoramento transparente de equipes: tempo ativo, pausas, aplicativos e reuniões, com ciência assinada por cada colaborador (LGPD).",
     technicalFocus: [
-      "Next.js, React e TypeScript no frontend",
-      "Backend Node.js/TypeScript com regras de agenda e autenticação",
-      "Modelagem de dados para clientes, profissionais, serviços e agendamentos",
-      "RBAC, planos, dashboard operacional e fluxo de produto real",
+      "Backend FastAPI com painel web e agente para Windows e Linux",
+      "API REST e webhooks documentados publicamente",
+      "Planos, faturas e integração de cobrança com Mercado Pago (Pix e boleto)",
+      "Testes de regras de negócio e de interface",
     ],
-    stack: ["Next.js", "React", "TypeScript", "Node.js", "MySQL", "Docker", "Tailwind CSS"],
-    demo: "https://hublyapp.com.br/",
+    stack: ["Python", "FastAPI", "SQLite", "JavaScript", "Webhooks"],
+    demo: "https://rumo.shardweb.app",
+    docs: "https://rumo.mintlify.app",
   },
   {
-    title: "Hubly Tickets",
-    status: "Módulo real",
+    title: "Sobra",
+    status: "Uso próprio",
     summary:
-      "Central de chamados, dúvidas, ideias e solicitações para organizar suporte do ecossistema Hubly em um canal profissional.",
+      "Controle de gastos para casal: API e app Android que leem notificações de compra e mostram quanto está livre no mês.",
     technicalFocus: [
-      "Modelagem de chamados, tópicos e fluxo de atendimento",
-      "Experiência de suporte com fórum e abertura de solicitações",
-      "Integração ao produto principal como módulo complementar",
+      "Clean Architecture por funcionalidade, com motor de cálculo coberto por testes",
+      "Login Google, JWT com refresh rotativo e dados sensíveis cifrados",
+      "Sincronização offline idempotente e servidor MCP para uso com assistentes de IA",
     ],
-    stack: ["React", "TypeScript", "Node.js", "MySQL", "Tailwind CSS"],
-    github: "https://github.com/sidneyjfg/support-hubly",
+    stack: ["TypeScript", "Fastify", "PostgreSQL", "Zod", "Vitest", "Kotlin"],
+    github: "https://github.com/sidneyjfg/sobra",
+  },
+  {
+    title: "Pulso ERP",
+    status: "Produto próprio",
+    summary:
+      "ERP SaaS multiempresa e multiloja para pequenos negócios: vendas, estoque, compras e integração com iFood.",
+    technicalFocus: [
+      "Monorepo com web (Next.js), API (Fastify) e worker de filas",
+      "Estoque por movimentações, RBAC granular e auditoria",
+      "Testes de segurança, integração e concorrência de estoque",
+    ],
+    stack: ["Next.js", "React", "TypeScript", "Fastify", "Redis", "BullMQ", "Docker"],
+    github: "https://github.com/sidneyjfg/pulso",
+  },
+  {
+    title: "Hubly",
+    status: "Produto próprio",
+    summary:
+      "SaaS de agendamento, gestão e presença digital para clínicas, barbearias e salões.",
+    technicalFocus: [
+      "Agenda, clientes, profissionais, planos e operação diária",
+      "Autenticação, perfis de acesso e lembretes",
+      "Módulo de chamados para o suporte do produto",
+    ],
+    stack: ["Next.js", "React", "TypeScript", "Node.js", "MySQL", "Docker"],
+    github: "https://github.com/sidneyjfg/hubly",
   },
   {
     title: "API iFood ↔ ERP",
     status: "Case técnico",
     summary:
-      "Integração backend para processar pedidos, webhooks e sincronização de estoque entre iFood e ERP em contexto multi-loja.",
+      "Integração backend para processar pedidos, webhooks e sincronização de estoque entre iFood e ERP em contexto multiloja.",
     technicalFocus: [
       "API REST com Node.js, TypeScript e Express",
-      "Idempotência por loja para reduzir duplicidade operacional",
-      "Sequelize/MySQL, Docker, logs e reconciliação de eventos",
+      "Idempotência por loja para evitar duplicidade",
+      "Logs e reconciliação de eventos",
     ],
     stack: ["Node.js", "TypeScript", "Express.js", "Sequelize", "MySQL", "Docker"],
     github: "https://github.com/sidneyjfg/apiIfood",
   },
   {
-    title: "App de Agendamentos",
-    status: "MVP em pausa",
+    title: "Comparador de anexos RICMS",
+    status: "Ferramenta no ar",
     summary:
-      "Backend para agendamentos com clientes, equipe, serviços, disponibilidade, lembretes via WhatsApp e planos com Stripe.",
+      "Automatiza a conferência entre duas versões de um anexo fiscal em PDF, apontando itens adicionados, removidos e campos alterados.",
     technicalFocus: [
-      "API Node/Express com Prisma e MySQL",
-      "Autenticação JWT, rotas por domínio e webhooks Stripe",
-      "Lembretes automáticos com WhatsApp e rotinas agendadas",
+      "Extração e estruturação de dados de PDF",
+      "Comparação por CEST, NBM/SH, descrição e MVA",
+      "Processamento no navegador, sem enviar arquivos a servidor",
     ],
-    stack: ["Node.js", "Express.js", "Prisma", "MySQL", "Stripe", "JWT", "node-cron"],
-    github: "https://github.com/sidneyjfg/agendamento",
+    stack: ["TypeScript", "Vite", "PDF.js"],
+    github: "https://github.com/sidneyjfg/compara",
+    demo: "https://sidneyjfg.github.io/compara/",
+  },
+  {
+    title: "Sopro",
+    status: "Open source",
+    summary:
+      "Leva o som do PC ao fone de outro computador e usa o celular Android como microfone, pelo Wi-Fi.",
+    technicalFocus: [
+      "Protocolo próprio sobre UDP com buffer de jitter",
+      "Áudio cifrado com ChaCha20-Poly1305",
+      "Núcleo em Rust compartilhado com o app Android via JNI",
+    ],
+    stack: ["Rust", "Kotlin", "Android", "Linux"],
+    github: "https://github.com/sidneyjfg/sopro",
+  },
+  {
+    title: "Oink — port para Linux",
+    status: "Open source",
+    summary:
+      "Contribuição em um fork do Oink (de Hachiwii), app que compartilha teclado e mouse entre computadores: adicionei o suporte a Linux.",
+    technicalFocus: [
+      "Injeção de teclado e mouse em X11",
+      "Área de transferência entre sistemas, com texto e imagens",
+      "Instaladores e release automatizada para Linux",
+    ],
+    stack: ["Rust", "Linux", "GitHub Actions"],
+    github: "https://github.com/sidneyjfg/oink",
   },
 ];

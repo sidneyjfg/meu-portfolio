@@ -14,8 +14,8 @@ const highlights = [
     icon: Database,
   },
   {
-    title: "Operação & suporte",
-    text: "Vivência com ERP, marketplaces, pedidos, notas fiscais, incidentes, logs e troubleshooting.",
+    title: "Automação de processos",
+    text: "Monitoramento de pedidos, conversão XML para JSON, webhooks e rotinas agendadas, com vivência em ERP e marketplaces.",
     icon: ServerCog,
   },
   {

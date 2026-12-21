@@ -4,9 +4,9 @@ import { Badge, Container } from "@/pages/components";
 import { SOCIALS } from "@/data";
 
 const stats = [
-  { value: "4+", label: "anos entre suporte, web e desenvolvimento" },
+  { value: "3+", label: "anos na Nérus, do suporte ao desenvolvimento" },
   { value: "Nérus", label: "progressão de suporte a Full Stack" },
-  { value: "Full Stack", label: "React, Node, TypeScript, Python e MySQL" },
+  { value: "Full Stack", label: "React, Node.js, TypeScript, Python e SQL" },
 ];
 
 export default function Hero() {
@@ -24,16 +24,16 @@ export default function Hero() {
           <div className="text-center lg:text-left">
             <div className="mx-auto flex w-fit flex-wrap justify-center gap-2 lg:mx-0">
               <Badge>Full Stack</Badge>
-              <Badge>Backend & APIs</Badge>
-              <Badge>DevOps operacional</Badge>
+              <Badge>Back-end e Front-end</Badge>
+              <Badge>Automação de processos</Badge>
             </div>
 
             <h1 className="mt-6 text-4xl font-semibold tracking-tight text-zinc-950 text-balance dark:text-white sm:text-5xl md:text-6xl">
-              Desenvolvedor Full Stack.
+              Desenvolvedor Full Stack e de automações.
             </h1>
 
             <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-zinc-600 text-pretty dark:text-zinc-300 lg:mx-0">
-              Analista Full Stack Júnior com experiência progressiva em suporte técnico, integrações, APIs, banco de dados, rotinas de ERP, marketplaces, Docker/Linux e produtos web/mobile.
+              Construo APIs, interfaces web e integrações que tiram trabalho manual da operação. Analista Full Stack Júnior na Nérus, com vivência em ERP, marketplaces, Docker/Linux e produtos próprios no ar.
             </p>
 
             <div className="mt-8 flex flex-wrap justify-center gap-3 lg:justify-start">

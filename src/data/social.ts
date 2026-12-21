@@ -3,7 +3,7 @@ export const SOCIALS = {
   linkedin: "https://www.linkedin.com/in/sidneyjunio",
   email: "mailto:sidneyjunio191@gmail.com",
   whatsapp:
-    "https://wa.me/5531995734976?text=Oi%2C%20Sidney.%20Quero%20conversar%20sobre%20minha%20opera%C3%A7%C3%A3o.",
+    "https://wa.me/5531995734976?text=Oi%2C%20Sidney.%20Quero%20conversar%20sobre%20uma%20vaga.",
   phoneHref: "tel:+5531995734976",
   phoneLabel: "+55 (31) 99573-4976",
   location: "Curitiba, PR",

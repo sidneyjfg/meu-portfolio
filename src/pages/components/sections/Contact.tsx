@@ -17,7 +17,7 @@ export default function Contact() {
           <div>
             <SectionTitle>Contato</SectionTitle>
             <p className="max-w-2xl text-lg leading-8 text-zinc-600 dark:text-zinc-300">
-              Aberto a conversas para vagas Full Stack, Backend, integrações, produto interno, SaaS e contextos com operação técnica.
+              Aberto a vagas de Desenvolvedor Full Stack, Back-end, Front-end e Automação de processos.
             </p>
             <div className="mt-5 flex flex-wrap gap-3 text-sm text-zinc-600 dark:text-zinc-300">
               <span className="inline-flex items-center gap-2">

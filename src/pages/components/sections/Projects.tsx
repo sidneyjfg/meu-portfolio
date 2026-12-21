@@ -9,7 +9,7 @@ export default function Projects() {
         <div className="mb-8 max-w-3xl">
           <SectionTitle>Projetos técnicos</SectionTitle>
           <p className="leading-7 text-zinc-600 dark:text-zinc-300">
-            Projetos usados como evidência técnica. Repositório só aparece quando ajuda a avaliação; projetos em pausa ou cases técnicos são rotulados de forma explícita.
+            Produtos, integrações e ferramentas que construí, com o status de cada um e o link para ver funcionando ou ler o código.
           </p>
         </div>
 
@@ -49,7 +49,16 @@ export default function Projects() {
                     className="inline-flex items-center gap-2 text-sm font-semibold text-zinc-800 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-400/50 dark:text-zinc-100"
                   >
                     <ExternalLink className="h-4 w-4" aria-hidden="true" />
-                    Ver demo
+                    Ver no ar
+                  </a>
+                ) : null}
+                {project.docs ? (
+                  <a
+                    href={project.docs}
+                    className="inline-flex items-center gap-2 text-sm font-semibold text-zinc-800 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-400/50 dark:text-zinc-100"
+                  >
+                    <ExternalLink className="h-4 w-4" aria-hidden="true" />
+                    Documentação da API
                   </a>
                 ) : null}
                 {project.github ? (
